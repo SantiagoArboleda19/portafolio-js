@@ -100,6 +100,46 @@ Se cubren 4 tipos distintos: `string`, `number`, `boolean` y `object`.
 
 ![Consola con la tarjeta de presentación](img/screenshot/week-1/console-screenshot-d1.png)
 
+### v0.2: saludo inteligente y prevalidación de contacto
+
+**Semana 1 · Día 2** (29/12/2026)
+
+**Rama:** `feature/pf-saludo-validacion`
+
+**Objetivo:** aplicar condicionales y ciclos para personalizar el saludo y definir las reglas de validación del contacto.
+
+#### Qué se agregó
+
+- Saludo según la variable `hour`, con una cadena `if` / `else if` / `else`.
+- Mensaje de disponibilidad con un operador ternario sobre `available`.
+- Datos de prueba del contacto: nombre, correo y mensaje.
+- Ciclo `for` que recorre el correo y cuenta las `@` y los puntos posteriores a la `@`.
+- Reporte que acumula todos los errores y los muestra con `console.error`, o un mensaje de éxito con `console.info`.
+
+#### Rangos del saludo
+
+| Saludo | Horas |
+| --- | --- |
+| Buenos días | 5 a 11 |
+| Buenas tardes | 12 a 18 |
+| Buenas noches | 19 a 23 y 0 a 4 |
+
+#### Reglas de validación
+
+| Dato | Regla |
+| --- | --- |
+| Nombre | No puede estar vacío |
+| Correo | Exactamente una `@` y al menos un punto después de ella |
+| Mensaje | Mínimo 20 caracteres |
+
+#### Cómo se probó
+
+- Horas 6, 13, 20 y 0.
+- `available` en `true` y en `false`.
+- Un contacto válido y uno con los tres datos incorrectos.
+
+![Consola con la funcionalidad](img/screenshot/week-1/console-screenshot-d2.png)
+
 ---
 
 ## Estructura del proyecto
